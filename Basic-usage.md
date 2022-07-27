@@ -30,6 +30,8 @@ The second will hide these tabs and show particular reference by hovering/clicki
 
 <img width="380" alt="image" src="https://user-images.githubusercontent.com/7346258/181367566-63ab76bc-f28a-49dc-9b2f-251d01f0cb4d.png">
 
+You can use it to safe the space on small displays or hust if you like it.
+
 
 
 
