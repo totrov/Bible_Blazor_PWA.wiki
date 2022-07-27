@@ -16,6 +16,7 @@ Note that you can load only units you need selecting it in the drop-down element
 
 6. Go to the plans page 
 <img width="186" alt="image" src="https://user-images.githubusercontent.com/7346258/181357047-4233cf8c-c9af-4b58-a3f2-b255542dbb8a.png">
+
 7. Select the lesson section you need and the lesson.
 
 Now you are prepared!
