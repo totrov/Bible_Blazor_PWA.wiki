@@ -15,6 +15,8 @@ This setup will result in:
 
 <img width="296" alt="image" src="https://user-images.githubusercontent.com/7346258/181361130-68699975-7367-414b-9d86-5bde5108ea6a.png">
 
+The file downloaded after first button can be used as a source for the second.
+
 The recommendation is to use first slider for setting margin if you prefer blocks mode. It will set all margins to the same value.
 If you prefer "text" mode I recommend to set general margin to zero, left margin to indent value and right margin as zero. And set "hide blocks borders"
 <img width="296" alt="image" src="https://user-images.githubusercontent.com/7346258/181361610-047ab693-9b63-4943-af37-8bb0a6596ea0.png">
