@@ -1,9 +1,11 @@
 # Font size
 This most frequently used parameter is moved in the toolbar menu on the top of lesson pages. It is simple "A+" for increase and "A-" for decreasing font size:
+
 <img width="172" alt="image" src="https://user-images.githubusercontent.com/7346258/181359318-6b21e665-2826-44b7-aa54-bd967bf0658f.png">
 # Other visual parameters:
 You can find other parameters in the options => parameters => visual.
 1. You can set blocks color per each level of the lesson specifically. 
+
 <img width="905" alt="image" src="https://user-images.githubusercontent.com/7346258/181360262-5321291d-b58a-417c-9976-7459edf1f1d9.png">
 This setup will result in:
 <img width="920" alt="image" src="https://user-images.githubusercontent.com/7346258/181360717-d201bd9f-d8b3-4051-8681-928c76ffb9b2.png">
