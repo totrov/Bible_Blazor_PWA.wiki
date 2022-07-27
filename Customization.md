@@ -22,5 +22,10 @@ If you prefer "text" mode I recommend to set general margin to zero, left margin
 It will look like this:
 <img width="906" alt="image" src="https://user-images.githubusercontent.com/7346258/181361876-9fdc9253-d5c3-47a4-adfe-9e2212b906d9.png">
 
+# Import and export of your preferences
+You can save you preferences and load it on another device yosing import and export fuctionality:
+<img width="315" alt="image" src="https://user-images.githubusercontent.com/7346258/181362306-53c96ae3-6400-4099-a726-2d6385af3d8a.png">
+
+
 
 
