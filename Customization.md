@@ -5,6 +5,7 @@ This most frequently used parameter is moved in the toolbar menu on the top of l
 
 # Other visual parameters:
 You can find other parameters in the options => parameters => visual.
+Note that all you customization can be transferred to antoher device or shared with friends in [two steps](s)
 1. You can set blocks color per each level of the lesson specifically. 
 
 <img width="905" alt="image" src="https://user-images.githubusercontent.com/7346258/181360262-5321291d-b58a-417c-9976-7459edf1f1d9.png">
