@@ -29,7 +29,7 @@ You can save you preferences and load it on another device yosing import and exp
 <img width="315" alt="image" src="https://user-images.githubusercontent.com/7346258/181362306-53c96ae3-6400-4099-a726-2d6385af3d8a.png">
 
 The "Download current preferences" button gives you a file you can use during "load preferences"
-
+Save, transfer to another device or share with friends your styles!
 
 
 
