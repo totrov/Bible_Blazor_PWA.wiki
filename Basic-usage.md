@@ -23,8 +23,13 @@ You can change the mode in the side menu:
 
 <img width="163" alt="image" src="https://user-images.githubusercontent.com/7346258/181366434-23fc7891-7f5c-4a2d-b2a0-78c15b0745fd.png">
 
-The first mode will show all references in current block in one element. you can swith element clicking tab or the reference in the text.
+The first mode will show all references in current block in one element. You can swith element clicking tab or the reference in the text.
 <img width="923" alt="image" src="https://user-images.githubusercontent.com/7346258/181366598-45301721-db9b-4997-bba8-a8d9a5cbb788.png">
+
+The second will hide these tabs and show particular reference by hovering/clicking on it:
+
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/7346258/181367566-63ab76bc-f28a-49dc-9b2f-251d01f0cb4d.png">
+
 
 
 
