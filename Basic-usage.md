@@ -12,6 +12,10 @@ The <img width="41" alt="image" src="https://user-images.githubusercontent.com/7
 
 To hide/show all bible references you can use 
 <img width="17" alt="image" src="https://user-images.githubusercontent.com/7346258/181365911-e947dffa-7203-428b-a964-8c8c7d599341.png">
+
+The second will hide these tabs and display reference by click in the text (or hovering if you have mouse/cursor device)
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/7346258/181367335-2d533d3d-a8fc-4da2-96e9-632a110eedfa.png">
+
 button in toolbar
 
 # 2 modes of Bible references display.
