@@ -11,6 +11,7 @@ This setup will result in:
 <img width="920" alt="image" src="https://user-images.githubusercontent.com/7346258/181360717-d201bd9f-d8b3-4051-8681-928c76ffb9b2.png">
 2. Also you can set color for toolbar and Bible reference section.
 3. On the top of visual parameters you can setup blocks margins.
+
 <img width="296" alt="image" src="https://user-images.githubusercontent.com/7346258/181361130-68699975-7367-414b-9d86-5bde5108ea6a.png">
 
 The recommendation is to use first slider for setting margin if you prefer blocks mode. It will set all margins to the same value.
