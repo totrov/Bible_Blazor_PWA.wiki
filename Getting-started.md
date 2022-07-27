@@ -7,6 +7,7 @@ It's easy.
 3. Now it should be available as application on your iOS/Android/Windows/whatever device
 4. Go to the parameters page
 <img width="191" alt="image" src="https://user-images.githubusercontent.com/7346258/181356552-a49ce259-f4e5-4912-ac78-13241766fd17.png">
+
 5. Load lessons from cloud pressing Load button in lessons plans loading section
 <img width="362" alt="image" src="https://user-images.githubusercontent.com/7346258/181356777-688fa47e-ec7a-4224-8eec-f14926c57a6a.png">
 Note that you can load only units you need selecting it in the drop-down element. The time needed for all lessons be loaded is around 1 minute. It also depends on your internet connection. Please be patient and track the loading process below.
